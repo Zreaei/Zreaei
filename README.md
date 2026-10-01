@@ -26,6 +26,3 @@
 ![](https://github-readme-stats.vercel.app/api?username=Zreaei&theme=dracula&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Zreaei&theme=dracula&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Zreaei&theme=dracula&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Zreaei&theme=algolia&no-frame=false&no-bg=false&margin-w=4)
